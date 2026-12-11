@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="appointment-booking" name="Запись на прием">
+    <mxGraphModel dx="1354" dy="842" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="720" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=30;fontStyle=1;fontColor=#17283e;" value="Запись пациента на прием" vertex="1">
+          <mxGeometry height="45" width="950" x="50" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;align=left;fontSize=15;fontColor=#465569;" value="DFD текущего процесса с предлагаемыми мерами защиты" vertex="1">
+          <mxGeometry height="30" width="950" x="50" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="internal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=15;dashed=1;fillColor=#f7faff;strokeColor=#788ea8;fontColor=#34485f;fontSize=15;pointerEvents=0;" value="Внутренний контур клиники" vertex="1">
+          <mxGeometry height="400" width="650" x="320" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fontStyle=1;fillColor=#ffffff;strokeColor=#788ea8;fontColor=#17283e;" value="Пациент" vertex="1">
+          <mxGeometry height="62" width="140" x="50" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="booking" parent="1" style="rounded=1;whiteSpace=wrap;html=1;spacing=6;fontSize=16;fillColor=#dceaff;strokeColor=#577aa7;fontColor=#17283e;" value="&lt;b&gt;Запись на прием&lt;/b&gt;&lt;br&gt;Сотрудник ресепшена" vertex="1">
+          <mxGeometry height="78" width="200" x="345" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="journal" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fontSize=16;fillColor=#e8effb;strokeColor=#577aa7;fontColor=#17283e;" value="&lt;b&gt;Excel-журнал врача&lt;/b&gt;&lt;br&gt;Journal-Doctor-FIO" vertex="1">
+          <mxGeometry height="175" width="190" x="756" y="203" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fontStyle=1;fillColor=#ffffff;strokeColor=#788ea8;fontColor=#17283e;" value="Врач" vertex="1">
+          <mxGeometry height="58" width="200" x="345" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="controls-title" parent="1" style="text;html=1;align=left;fontSize=16;fontStyle=1;fontColor=#2f5246;" value="Предлагаемые меры" vertex="1">
+          <mxGeometry height="30" width="350" x="1015" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="controls" parent="1" style="rounded=1;whiteSpace=wrap;html=1;spacingLeft=12;align=left;fontSize=15;fillColor=#e9f4ed;strokeColor=#7a9e8e;fontColor=#244539;" value="Врачу доступен его журнал&lt;br&gt;Ресепшену доступны поля записи&lt;br&gt;Чтение и правки журналируются" vertex="1">
+          <mxGeometry height="131" width="345" x="1015" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="request" edge="1" parent="1" source="patient" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#344d69;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=14;labelBackgroundColor=#ffffff;" target="booking" value="хочет записаться &lt;br&gt;на прием">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="write-booking" edge="1" parent="1" source="booking" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#344d69;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.2;fontSize=14;labelBackgroundColor=#f7faff;" target="journal" value="Запись пациента&lt;br&gt;к специалисту">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="read-journal" edge="1" parent="1" source="journal" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#344d69;strokeWidth=2;exitX=0;exitY=0.57;entryX=0.74;entryY=0;fontSize=14;labelBackgroundColor=#f7faff;" target="doctor" value="Записи из своего&lt;br&gt;журнала">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edit-journal" edge="1" parent="1" source="doctor" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#344d69;strokeWidth=2;exitX=1;exitY=0.5;entryX=0.5;entryY=1;fontSize=14;labelBackgroundColor=#f7faff;" target="journal" value="Правки своего&lt;br&gt;журнала">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="proposed-measures" edge="1" parent="1" source="journal" style="html=1;endArrow=none;dashed=1;strokeColor=#7a9e8e;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="controls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

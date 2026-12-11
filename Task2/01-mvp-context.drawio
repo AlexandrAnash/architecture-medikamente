@@ -1,0 +1,126 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="medikamente-target-context" name="C1 · Целевое состояние">
+    <mxGraphModel dx="1668" dy="1038" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1110" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=32;fontStyle=1;fontColor=#17283e;" value="Медикаменте · Платформа обслуживания пациентов" vertex="1">
+          <mxGeometry height="48" width="1180" x="55" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontColor=#465569;" value="C4 · Диаграмма системного контекста (C1) · Целевое состояние" vertex="1">
+          <mxGeometry height="28" width="1180" x="55" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#0e3c66;strokeColor=#0e3c66;fontColor=#ffffff;" value="&lt;b&gt;Пациент&lt;/b&gt;&lt;br&gt;&lt;br&gt;Записывается, подтверждает или отменяет прием. Открывает только свои анализы, заключения и договор." vertex="1">
+          <mxGeometry height="150" width="310" x="45" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#0e3c66;strokeColor=#0e3c66;fontColor=#ffffff;" value="&lt;b&gt;Сотрудник ресепшена&lt;/b&gt;&lt;br&gt;&lt;br&gt;Следит за расписанием филиала и получает оповещения о решении пациента." vertex="1">
+          <mxGeometry height="150" width="310" x="45" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="duty" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#0e3c66;strokeColor=#0e3c66;fontColor=#ffffff;" value="&lt;b&gt;Дежурный специалист&lt;/b&gt;&lt;br&gt;&lt;br&gt;Проверяет подозрительные обращения к данным по журналу аудита." vertex="1">
+          <mxGeometry height="150" width="310" x="45" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="analyst" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#0e3c66;strokeColor=#0e3c66;fontColor=#ffffff;" value="&lt;b&gt;Бизнес-аналитик&lt;/b&gt;&lt;br&gt;&lt;br&gt;Строит отчеты по загрузке филиалов." vertex="1">
+          <mxGeometry height="150" width="310" x="45" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;spacing=16;fontSize=17;fillColor=#1168a6;strokeColor=#1168a6;fontColor=#ffffff;" value="&lt;b&gt;Платформа обслуживания пациентов&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Ведет запись, профили, договоры, меддокументы и платежи. Проверяет права по роли и владельцу, фиксирует доступ и исполняет запросы пациентов на прекращение обработки." vertex="1">
+          <mxGeometry height="320" width="400" x="650" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="ad" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#e8edf3;strokeColor=#7a889b;fontColor=#17283e;" value="&lt;b&gt;Active Directory&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Корпоративный каталог учетных записей сотрудников." vertex="1">
+          <mxGeometry height="120" width="300" x="1360" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#e8edf3;strokeColor=#7a889b;fontColor=#17283e;" value="&lt;b&gt;Лаборатория&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Передает результаты по номеру заказа." vertex="1">
+          <mxGeometry height="120" width="300" x="1360" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="bank" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#e8edf3;strokeColor=#7a889b;fontColor=#17283e;" value="&lt;b&gt;Платежный шлюз&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Проводит платеж и возвращает подтверждение." vertex="1">
+          <mxGeometry height="120" width="300" x="1360" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="accounting" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#e8edf3;strokeColor=#7a889b;fontColor=#17283e;" value="&lt;b&gt;1С:Бухгалтерия предприятия&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Регистрирует подтвержденные оплаты." vertex="1">
+          <mxGeometry height="120" width="300" x="1360" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="push" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#e8edf3;strokeColor=#7a889b;fontColor=#17283e;" value="&lt;b&gt;Служба push-уведомлений&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Доставляет напоминания в мобильное приложение пациента." vertex="1">
+          <mxGeometry height="120" width="300" x="1360" y="722" as="geometry" />
+        </mxCell>
+        <mxCell id="files" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#e8edf3;strokeColor=#7a889b;fontColor=#17283e;" value="&lt;b&gt;Файловый сервер клиники&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Хранит исходные журналы Excel." vertex="1">
+          <mxGeometry height="120" width="300" x="1360" y="887" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;spacing=12;fontSize=15;fillColor=#e9f4ed;strokeColor=#7a9e8e;fontColor=#244539;" value="&lt;b&gt;Аналитическая платформа&lt;/b&gt;&lt;br&gt;[Программная система]&lt;br&gt;&lt;br&gt;Загружает только разрешенные поля. Публикует сводки по филиалам и периодам, скрывает малые группы." vertex="1">
+          <mxGeometry height="180" width="400" x="650" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-platform" edge="1" parent="1" source="patient" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.2;" target="platform" value="Портал пациента&lt;br&gt;и мобильное приложение">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="250" />
+              <mxPoint x="480" y="389" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="staff-platform" edge="1" parent="1" source="staff" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.45;" target="platform" value="Работает через портал ресепшена">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="470" />
+              <mxPoint x="510" y="469" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-duty" edge="1" parent="1" source="platform" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=0;exitY=0.8;entryX=1;entryY=0.5;" target="duty" value="Оповещает о нарушениях">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <Array as="points">
+              <mxPoint x="495" y="581" />
+              <mxPoint x="495" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-ad" edge="1" parent="1" source="platform" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=1;exitY=0.12;entryX=0;entryY=0.5;" target="ad" value="Проверяет учетную запись">
+          <mxGeometry relative="1" x="0.46" y="-10" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="363" />
+              <mxPoint x="1150" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-platform" edge="1" parent="1" source="lab" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.31;" target="platform" value="Передает результат анализа">
+          <mxGeometry relative="1" x="-0.46" y="-10" as="geometry">
+            <Array as="points">
+              <mxPoint x="1195" y="338" />
+              <mxPoint x="1195" y="424" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-bank" edge="1" parent="1" source="platform" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="bank" value="Запрашивает проведение платежа">
+          <mxGeometry relative="1" x="0.0997" y="-14" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1205" y="485" />
+              <mxPoint x="1205" y="486" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-accounting" edge="1" parent="1" source="platform" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=1;exitY=0.69;entryX=0;entryY=0.5;" target="accounting" value="Передает подтвержденную оплату">
+          <mxGeometry relative="1" x="0.46" y="-10" as="geometry">
+            <Array as="points">
+              <mxPoint x="1195" y="546" />
+              <mxPoint x="1195" y="634" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-push" edge="1" parent="1" source="platform" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=1;exitY=0.89;entryX=0;entryY=0.5;" target="push" value="Заказывает напоминание">
+          <mxGeometry relative="1" x="0.46" y="-10" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="610" />
+              <mxPoint x="1150" y="782" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-analytics" edge="1" parent="1" source="platform" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="analytics" value="Передает разрешенные поля записей">
+          <mxGeometry relative="1" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="files-analytics" edge="1" parent="1" source="files" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="analytics" value="Источник пакетной загрузки">
+          <mxGeometry relative="1" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="analyst-analytics" edge="1" parent="1" source="analyst" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#405871;strokeWidth=2;fontSize=14;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="analytics" value="Читает только сводные отчеты">
+          <mxGeometry relative="1" y="-10" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
