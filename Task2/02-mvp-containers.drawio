@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="care" name="Медикаменте · Целевая архитектура C2">
-    <mxGraphModel dx="1762" dy="1096" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3380" pageHeight="2350" math="0" shadow="0">
+    <mxGraphModel dx="3459" dy="2152" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3380" pageHeight="2350" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
