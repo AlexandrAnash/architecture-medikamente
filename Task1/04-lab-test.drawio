@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="medical-record" name="04">
+    <mxGraphModel dx="1459" dy="908" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="720" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=30;fontStyle=1;fontColor=#17283e;" value="&lt;p&gt;&lt;strong&gt;Учет лабораторных анализов&lt;/strong&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="45" width="950" x="50" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;align=left;fontSize=15;fontColor=#465569;" value="DFD текущего процесса с предлагаемыми мерами защиты" vertex="1">
+          <mxGeometry height="30" width="950" x="50" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="internal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=15;dashed=1;fillColor=#f7faff;strokeColor=#788ea8;fontColor=#34485f;fontSize=15;pointerEvents=0;" value="Внутренний контур клиники" vertex="1">
+          <mxGeometry height="310" width="602.5" x="352.5" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="controls-title" parent="1" style="text;html=1;align=left;fontSize=16;fontStyle=1;fontColor=#2f5246;" value="Предлагаемые меры" vertex="1">
+          <mxGeometry height="30" width="340" x="1015" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="controls" parent="1" style="rounded=1;whiteSpace=wrap;html=1;spacingLeft=12;align=left;fontSize=15;fillColor=#e9f4ed;strokeColor=#7a9e8e;fontColor=#244539;" value="&lt;div&gt;Обмен с лабораторией&lt;/div&gt;&lt;div&gt;Передавать ID направления и только данные, нужные для анализа.&lt;/div&gt;&lt;div&gt;Шифровать канал передачи.&lt;br&gt;&lt;br&gt;&lt;div&gt;Реестр анализов&lt;/div&gt;&lt;div&gt;Ограничить доступ по рабочим ролям.&lt;/div&gt;&lt;div&gt;Журналировать чтение и изменение записей.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="209" width="345" x="1012.5" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-7" edge="1" parent="1" source="ZtuZgD5Orl-T1er9WWkO-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="ZtuZgD5Orl-T1er9WWkO-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-8" connectable="0" parent="ZtuZgD5Orl-T1er9WWkO-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Результаты &lt;br&gt;анализов" vertex="1">
+          <mxGeometry relative="1" x="-0.3127" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=#ffffff;strokeColor=#788ea8;fontColor=#17283e;spacing=6;" value="&lt;b&gt;Внешняя лаборатория&lt;/b&gt;" vertex="1">
+          <mxGeometry height="100" width="225" x="50" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-2" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fontSize=15;fillColor=#e8effb;strokeColor=#577aa7;fontColor=#17283e;" value="&lt;b&gt;RegistryByDate&lt;/b&gt;&lt;br&gt;В Excel реестр анализов за день" vertex="1">
+          <mxGeometry height="110" width="180" x="740" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-5" edge="1" parent="1" source="ZtuZgD5Orl-T1er9WWkO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.25;exitDx=0;exitDy=0;dashed=1;" target="ZtuZgD5Orl-T1er9WWkO-1">
+          <mxGeometry relative="1" x="0.0881" as="geometry" />
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-6" connectable="0" parent="ZtuZgD5Orl-T1er9WWkO-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Запрос &lt;br&gt;на проведение &lt;br&gt;анализов" vertex="1">
+          <mxGeometry relative="1" x="0.3952" y="2" as="geometry">
+            <mxPoint x="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fontStyle=1;fillColor=#ffffff;strokeColor=#788ea8;fontColor=#17283e;" value="Ведение реестра анализов&lt;div&gt;&lt;font style=&quot;font-weight: normal; font-size: 15px;&quot;&gt;Например лаборантом&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="200" x="425" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-10" edge="1" parent="1" source="ZtuZgD5Orl-T1er9WWkO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZtuZgD5Orl-T1er9WWkO-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZtuZgD5Orl-T1er9WWkO-11" connectable="0" parent="ZtuZgD5Orl-T1er9WWkO-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Запись о &lt;br&gt;анализе" vertex="1">
+          <mxGeometry relative="1" x="-0.2124" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

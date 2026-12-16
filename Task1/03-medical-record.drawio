@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="medical-record" name="Ведение медкарты">
+    <mxGraphModel dx="1354" dy="842" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="720" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=30;fontStyle=1;fontColor=#17283e;" value="Ведение медицинской карты" vertex="1">
+          <mxGeometry height="45" width="950" x="50" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;align=left;fontSize=15;fontColor=#465569;" value="DFD текущего процесса с предлагаемыми мерами защиты" vertex="1">
+          <mxGeometry height="30" width="950" x="50" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="internal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingTop=12;spacingLeft=15;dashed=1;fillColor=#f7faff;strokeColor=#788ea8;fontColor=#34485f;fontSize=15;pointerEvents=0;" value="Внутренний контур клиники" vertex="1">
+          <mxGeometry height="370" width="905" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=#ffffff;strokeColor=#788ea8;fontColor=#17283e;spacing=6;" value="&lt;b&gt;Медицинский специалист&lt;/b&gt;" vertex="1">
+          <mxGeometry height="100" width="225" x="75" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="handling" parent="1" style="rounded=1;whiteSpace=wrap;html=1;spacing=6;fontSize=16;fillColor=#dceaff;strokeColor=#577aa7;fontColor=#17283e;" value="&lt;b&gt;Работа с медкартой&lt;/b&gt;&lt;br&gt;Ручная обработка" vertex="1">
+          <mxGeometry height="100" width="205" x="405" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fontSize=16;fillColor=#e8effb;strokeColor=#577aa7;fontColor=#17283e;" value="&lt;b&gt;Медкарты&lt;/b&gt;&lt;br&gt;Excel или сканы&lt;br&gt;Общий файловый диск" vertex="1">
+          <mxGeometry height="160" width="175" x="755" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="controls-title" parent="1" style="text;html=1;align=left;fontSize=16;fontStyle=1;fontColor=#2f5246;" value="Предлагаемые меры" vertex="1">
+          <mxGeometry height="30" width="340" x="1015" y="187" as="geometry" />
+        </mxCell>
+        <mxCell id="controls" parent="1" style="rounded=1;whiteSpace=wrap;html=1;spacingLeft=12;align=left;fontSize=15;fillColor=#e9f4ed;strokeColor=#7a9e8e;fontColor=#244539;" value="Доступ по роли и связи с пациентом&lt;br&gt;Шифрование диска и резервных копий&lt;br&gt;Журнал чтения и изменений медкарт" vertex="1">
+          <mxGeometry height="127" width="345" x="1015" y="231" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-reads" edge="1" parent="1" source="doctor" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#344d69;strokeWidth=2;exitX=1;exitY=0.25;entryX=0;entryY=0.25;fontSize=14;labelBackgroundColor=#f7faff;" target="handling" value="Запрос&lt;br&gt;медкарты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-gets" edge="1" parent="1" source="handling" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#344d69;strokeWidth=2;exitX=0;exitY=0.5;entryX=1;entryY=0.5;fontSize=14;labelBackgroundColor=#f7faff;" target="doctor" value="Данные&lt;br&gt;медкарты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-edits" edge="1" parent="1" source="doctor" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#344d69;strokeWidth=2;exitX=1;exitY=0.75;entryX=0;entryY=0.75;fontSize=14;labelBackgroundColor=#f7faff;" target="handling" value="Изменения&lt;br&gt;медкарты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="read-storage" edge="1" parent="1" source="storage" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#344d69;strokeWidth=2;exitX=0;exitY=0.34;entryX=1;entryY=0.25;fontSize=14;labelBackgroundColor=#f7faff;" target="handling" value="Данные карты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="write-storage" edge="1" parent="1" source="handling" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#344d69;strokeWidth=2;exitX=1;exitY=0.75;entryX=0;entryY=0.66;fontSize=14;labelBackgroundColor=#f7faff;" target="storage" value="Сохранение&lt;br&gt;карты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="proposed-measures" edge="1" parent="1" source="storage" style="html=1;endArrow=none;dashed=1;strokeColor=#7a9e8e;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="controls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
